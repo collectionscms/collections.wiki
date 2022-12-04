@@ -14,15 +14,11 @@ npx create-superfast-app my-app
 clone project
 cd superfast/
 
-npm run db schema:sync
 npm run dev
 ~~~
 
 ## 構成
-
-### DB
-接続設定を入れないと、デフォルトでsqliteが使われます。ビルドが成功すると以下にバイナリファイルが生成されます。
-`superfast/superfast/.database/database.sqlite`
+TBA
 
 ## npm
 
@@ -37,9 +33,5 @@ npm run dev
 1. `npm publish`
 
 ## ベンチマーク
-
-- Based on
-  - [burdy.io](https://github.com/burdy-io/burdy)
-- Benchmark
-  - [Payload](https://github.com/payloadcms/payload)
-  - [Strapi](https://github.com/strapi/strapi)
+- [Payload](https://github.com/payloadcms/payload)
+- [Strapi](https://github.com/strapi/strapi)
