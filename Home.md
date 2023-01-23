@@ -26,7 +26,7 @@ TBA
 
 ## npm
 
-- [Superfast](https://www.npmjs.com/package/superfast-cms)
+- [Superfast](https://www.npmjs.com/package/superfastcms)
 - [Superfast Core](https://www.npmjs.com/package/superfast-core)
 - [Create Superfast App](https://www.npmjs.com/package/create-superfast-app)
 
