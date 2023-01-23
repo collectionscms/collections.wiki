@@ -33,7 +33,6 @@ TBA
 ## npmへのアップロード方法
 
 1. `npm run compile` /dist が更新されていることを確認
-1. `npm run postcompile` /dist にLICENSE, README.md 等のドキュメントがコピーされていることを確認
 1. `cd dist/`
 1. `npm publish`
 
