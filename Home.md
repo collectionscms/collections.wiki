@@ -2,7 +2,7 @@ Welcome to the Superfast wiki!
 
 ## 起動方法
 
-### for Customer
+### エンドユーザーとして使う手順
 
 ~~~sh
 npx create-superfast-app my-app
@@ -10,7 +10,7 @@ npx create-superfast-app my-app
 
 インストールされるverが古い場合は、`npx clear-npx-cache` を実行してキャッシュを削除してください。
 
-### for Developer
+### 開発者として使う手順
 
 ~~~sh
 clone project
