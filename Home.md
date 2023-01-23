@@ -24,7 +24,12 @@ npm run dev
   - https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716
 
 ## 構成
-TBA
+### コマンド
+```
+npm run dev -> 開発用のローカルサーバーを起動する
+npm run build -> 本番用のバージョンをビルドする
+npm run start -> 本番でサーバーを動かす
+```
 
 ## npm
 
