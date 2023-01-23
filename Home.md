@@ -25,12 +25,12 @@ npm run dev
   - https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716
 
 ## 構成
-### コマンド
-```
-npm run dev -> 開発用のローカルサーバーを起動する
-npm run build -> 本番用のバージョンをビルドする
-npm run start -> 本番でサーバーを動かす
-```
+- superfast
+  - CMS　UI層
+- superfast-core
+  - CMS　ビジネスロジック層
+- create-superfast-app
+  - エンドユーザー向けアプリインストーラー
 
 ## npm
 
