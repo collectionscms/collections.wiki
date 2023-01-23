@@ -5,7 +5,7 @@ Welcome to the Superfast wiki!
 ### エンドユーザーとして使う手順
 
 ~~~sh
-npx create-superfast-app my-app
+npx create-superfast-app@latest my-app
 ~~~
 
 インストールされるverが古い場合は、`npx clear-npx-cache` を実行してキャッシュを削除してください。
