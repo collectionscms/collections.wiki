@@ -38,4 +38,4 @@ TBA
 
 ## ベンチマーク
 - [Payload](https://github.com/payloadcms/payload)
-- [Strapi](https://github.com/strapi/strapi)
+- [Directus](https://github.com/directus/directus)
