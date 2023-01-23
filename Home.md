@@ -8,7 +8,7 @@ Welcome to the Superfast wiki!
 npx create-superfast-app@latest my-app
 ~~~
 
-インストールされるverが古い場合は、`npx clear-npx-cache` を実行してキャッシュを削除してください。
+インストールされるverが古い場合は、`npx -y clear-npx-cache` を実行してキャッシュを削除してください。
 
 
 ### 開発者として使う手順
