@@ -20,7 +20,7 @@ cd superfast/
 yarn prisma:migrate
 yarn prisma:seed
 
-npm run dev
+yarn dev
 ~~~
 
 ## コミットルール
