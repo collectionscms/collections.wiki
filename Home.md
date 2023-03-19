@@ -29,16 +29,13 @@ yarn dev
 
 ## 構成
 - superfast
-  - CMS　UI層
-- superfast-core
-  - CMS　ビジネスロジック層
+  - CMS
 - create-superfast-app
   - エンドユーザー向けアプリインストーラー
 
 ## npm
 
 - [Superfast](https://www.npmjs.com/package/superfastcms)
-- [Superfast Core](https://www.npmjs.com/package/superfast-core)
 - [Create Superfast App](https://www.npmjs.com/package/create-superfast-app)
 
 ## npmへのアップロード方法
