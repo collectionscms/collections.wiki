@@ -17,8 +17,8 @@ npx create-superfast-app@latest my-app
 clone project
 cd superfast/
 
-yarn prisma:migrate
-yarn prisma:seed
+yarn migrate:latest
+yarn seed:dev
 
 yarn dev
 ~~~
