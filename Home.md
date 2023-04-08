@@ -44,6 +44,13 @@ yarn dev
 1. `cd dist/`
 1. `npm publish`
 
+## ツール
+### webpack-bundle-analyzer
+.env に以下を追加する
+```
+WEBPACK_BUNDLE_ANALYZER=true
+```
+
 ## ベンチマーク
 - [Payload](https://github.com/payloadcms/payload)
 - [Directus](https://github.com/directus/directus)
