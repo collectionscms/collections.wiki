@@ -17,6 +17,9 @@ npx create-superfast-app@latest my-app
 clone project
 cd superfast/
 
+mv .env.sample .env
+vi .env # edit database settings
+
 yarn migrate:latest
 yarn seed:dev
 
