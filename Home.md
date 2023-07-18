@@ -45,7 +45,7 @@ yarn dev
 
 1. `npm run compile` /dist が更新されていることを確認
 1. `cd dist/`
-1. `npm publish`
+1. `release=true npm publish`
 
 ## ツール
 ### webpack-bundle-analyzer
