@@ -1,11 +1,11 @@
-Welcome to the Superfast wiki!
+Welcome to the Collections wiki!
 
 ## 起動方法
 
 ### エンドユーザーとして使う手順
 
 ~~~sh
-npx create-superfast-app@latest my-app
+npx create-collections-app@latest my-app
 ~~~
 
 インストールされるverが古い場合は、`npx -y clear-npx-cache` を実行してキャッシュを削除してください。
@@ -15,7 +15,7 @@ npx create-superfast-app@latest my-app
 
 ~~~sh
 clone project
-cd superfast/
+cd collections/
 
 mv .env.sample .env
 vi .env # edit database settings
@@ -31,15 +31,15 @@ yarn dev
   - https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716
 
 ## 構成
-- superfast
+- collections
   - CMS
-- create-superfast-app
+- create-collections-app
   - エンドユーザー向けアプリインストーラー
 
 ## npm
 
-- [Superfast](https://www.npmjs.com/package/superfastcms)
-- [Create Superfast App](https://www.npmjs.com/package/create-superfast-app)
+- [Collections](https://www.npmjs.com/package/collectionscms)
+- [Create Collections App](https://www.npmjs.com/package/create-collections-app)
 
 ## npmへのアップロード方法
 
