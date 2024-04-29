@@ -26,6 +26,8 @@ yarn seed:dev
 vim /etc/hosts
 
 サブドメインログインをするため以下を追加
+ref: https://github.com/nextauthjs/next-auth/discussions/4089#discussioncomment-2290660
+
 127.0.0.1       test.com
 127.0.0.1       app.test.com
 127.0.0.1       us.test.com
