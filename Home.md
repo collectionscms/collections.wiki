@@ -23,6 +23,14 @@ vi .env # edit database settings
 yarn migrate:latest
 yarn seed:dev
 
+vim /etc/hosts
+
+サブドメインログインをするため以下を追加
+127.0.0.1       test.com
+127.0.0.1       app.test.com
+127.0.0.1       us.test.com
+127.0.0.1       ja.test.com
+
 yarn dev
 ~~~
 
