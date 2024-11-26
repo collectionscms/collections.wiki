@@ -43,13 +43,14 @@ yarn dev
 ## 構成
 - collections
   - CMS
-- create-collections-app
-  - エンドユーザー向けアプリインストーラー
+- /docs
+  - HP、ドキュメント
+- /templates
+  - CMS拡張のテンプレート
 
 ## npm
 
-- [Collections](https://www.npmjs.com/package/collectionscms)
-- [Create Collections App](https://www.npmjs.com/package/create-collections-app)
+- [Plugin text generator](https://www.npmjs.com/package/@collectionscms/plugin-text-generator)
 
 ## npmへのアップロード方法
 
