@@ -2,15 +2,6 @@ Welcome to the Collections wiki!
 
 ## 起動方法
 
-### エンドユーザーとして使う手順
-
-~~~sh
-npx create-collections-app@latest my-app
-~~~
-
-インストールされるverが古い場合は、`npx -y clear-npx-cache` を実行してキャッシュを削除してください。
-
-
 ### 開発者として使う手順
 
 ~~~sh
@@ -34,6 +25,19 @@ ref: https://github.com/nextauthjs/next-auth/discussions/4089#discussioncomment-
 127.0.0.1       ja.test.com
 
 yarn dev
+~~~
+
+### Docker で起動する方法
+
+- `*.test.com` の自己証明書取得
+  - https://qiita.com/ohakutsu/items/814825a76b5299a96661
+
+~~~sh
+Docker を起動
+docker-compose -f docker-compose.yml -f docker-compose.dev.yml up
+
+HTTPS でログイン
+https://app.test.com/admin/auth/login
 ~~~
 
 ## コミットルール
