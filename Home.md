@@ -31,6 +31,7 @@ yarn dev
 
 - `*.test.com` の自己証明書取得
   - https://qiita.com/ohakutsu/items/814825a76b5299a96661
+- ホストマシンの /etc/ssl に配置
 
 ※ localhost でつなぎたいけど Auth.js が動かない
 
