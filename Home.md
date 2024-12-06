@@ -39,6 +39,9 @@ yarn dev
 Docker を起動
 docker-compose -f docker-compose.yml -f docker-compose.dev.yml up
 
+Docker を落とす
+docker-compose -f docker-compose.yml -f docker-compose.dev.yml down
+
 HTTPS でログイン
 https://app.test.com/admin/auth/login
 ~~~
